@@ -16,3 +16,5 @@ Página web de BiciRuta S.L., tienda de bicicletas. Proyecto de la práctica de 
 3. Abrir index.html y pulsar Go Live (abajo a la derecha).
 
 - Estado: versión estable en main.
+
+- Proyecto publicado y actualizado en GitHub.
